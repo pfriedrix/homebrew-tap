@@ -1,9 +1,9 @@
 class Pfxrun < Formula
   desc "Warm Xcode build slots for git worktrees, and an iOS simulator per branch"
   homepage "https://github.com/pfriedrix/pfxrun"
-  url "https://github.com/pfriedrix/pfxrun/releases/download/v0.2.0/pfxrun.tar.gz"
-  version "0.2.0"
-  sha256 "3ae72ada774a3f8be1daaad35776c48b9521f39cf93196220e253dac4776cc9c"
+  url "https://github.com/pfriedrix/pfxrun/releases/download/v0.3.0/pfxrun.tar.gz"
+  version "0.3.0"
+  sha256 "43cc7e27e377278c6a027d1137e0d3b451fcc485567c25df9ff74dafeed7ed3b"
   license "MIT"
 
   depends_on arch: :arm64
